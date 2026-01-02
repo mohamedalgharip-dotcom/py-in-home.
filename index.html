@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تعلم بايثون - المستوى الأول</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>🐍 تعلم بايثون للمبتدئين</h1>
+        <p>المستوى الأول - خطوتك الأولى في عالم البرمجة</p>
+    </header>
+
+    <nav>
+        <button onclick="showLesson(1)">ما هي البرمجة؟</button>
+        <button onclick="showLesson(2)">ما هي بايثون؟</button>
+        <button onclick="showLesson(3)">أمر print()</button>
+        <button onclick="showLesson(4)">المتغيرات</button>
+        <button onclick="showLesson(5)">تمارين</button>
+    </nav>
+
+    <main>
+        <div id="lesson1" class="lesson active">
+            <h2>📚 ما هي البرمجة؟</h2>
+            <div class="explanation">
+                <p>البرمجة هي طريقة لإعطاء الأوامر للحاسوب. مثلما تعطي صديقك تعليمات للوصول إلى مكان ما، تعطي الحاسوب تعليمات لتنفيذ مهام معينة.</p>
+                <p>البرمجة تشبه كتابة وصفة طبخ - تتبع خطوات معينة للحصول على نتيجة مرغوبة!</p>
+                <p>كل برنامج حاسوبي هو عبارة عن سلسلة من الأوامر المنطقية التي تؤدي إلى وظيفة محددة. من خلال البرمجة، يمكنك إنشاء مواقع ويب، تطبيقات جوال، ألعاب، وحتى أنظمة ذكاء اصطناعي.</p>
+            </div>
+            <div class="example">
+                <h3>أمثلة من الحياة اليومية:</h3>
+                <p><strong>مثال 1:</strong> عندما تطلب من المساعد الصوتي تشغيل أغنية</p>
+                <div class="code-block">
+// الأمر الذي تقوله: "شغل أغنية"
+// ما يفهمه الحاسوب:
+شغل_الأغنية(اسم_الأغنية)
+                </div>
+                <p><strong>مثال 2:</strong> عندما تستخدم آلة الصراف الآلي</p>
+                <div class="code-block">
+// الخطوات التي تتبعها:
+أدخل_البطاقة()
+أدخل_الرقم_السري()
+اختر_المبلغ()
+أخرج_النقود()
+                </div>
+            </div>
+            <div class="exercise">
+                <h3>🎯 تمرين تفاعلي:</h3>
+                <p>ما هي البرمجة باختصار؟ (اكتب إجابتك)</p>
+                <input type="text" id="input1" placeholder="اكتب إجابتك هنا..." class="answer-input">
+                <button onclick="checkAnswer('input1', 'feedback1')">تحقق من الإجابة</button>
+                <button onclick="showCorrectAnswer('input1', 'feedback1')">عرض الإجابة الصحيحة</button>
+                <div id="feedback1" class="feedback"></div>
+                <button onclick="toggleAnswer('answer1')">إظهار إجابة مقترحة</button>
+                <div id="answer1" class="answer hidden">
+                    <p>مثال: إعطاء أوامر للحاسوب، كتابة تعليمات، برمجة الحاسوب</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="lesson2" class="lesson">
+            <h2>🐍 ما هي بايثون؟</h2>
+            <div class="explanation">
+                <p>بايثون هي لغة برمجة سهلة وبسيطة، سميت على اسم ثعبان البايثون!</p>
+                <p>تتميز بايثون بأنها:</p>
+                <ul>
+                    <li>سهلة القراءة والكتابة</li>
+                    <li>تشبه اللغة الإنجليزية البسيطة</li>
+                    <li>مناسبة للمبتدئين</li>
+                    <li>تستخدم في العديد من المجالات</li>
+                </ul>
+                <p>بايثون تُستخدم في تطوير الويب، تحليل البيانات، الذكاء الاصطناعي، الأتمتة، والعديد من المجالات الأخرى. تم إنشاؤها في عام 1991 بواسطة غيدو فان روسوم، وهدفها كان جعل البرمجة أسهل وأكثر متعة.</p>
+            </div>
+            <div class="example">
+                <h3>أمثلة بايثون:</h3>
+                <p><strong>مثال 1:</strong> طباعة رسالة ترحيب</p>
+                <div class="code-block">
+print("مرحباً بالعالم!")
+                </div>
+                <p><strong>مثال 2:</strong> عمليات حسابية بسيطة</p>
+                <div class="code-block">
+print(5 + 3)  # النتيجة: 8
+print(10 - 2)  # النتيجة: 8
+print(4 * 6)   # النتيجة: 24
+                </div>
+                <p><strong>مثال 3:</strong> الجمع بين النصوص</p>
+                <div class="code-block">
+print("أهلاً" + " " + "بك")
+# النتيجة: أهلاً بك
+                </div>
+            </div>
+            <div class="exercise">
+                <h3>🎯 تمرين تفاعلي:</h3>
+                <p>لماذا بايثون مناسبة للمبتدئين؟ (اكتب سبباً واحداً)</p>
+                <input type="text" id="input2" placeholder="اكتب إجابتك هنا..." class="answer-input">
+                <button onclick="checkAnswer('input2', 'feedback2')">تحقق من الإجابة</button>
+                <button onclick="showCorrectAnswer('input2', 'feedback2')">عرض الإجابة الصحيحة</button>
+                <div id="feedback2" class="feedback"></div>
+                <button onclick="toggleAnswer('answer2')">إظهار إجابة مقترحة</button>
+                <div id="answer2" class="answer hidden">
+                    <p>مثال: لأنها سهلة، تشبه اللغة العادية، بسيطة، مناسبة للمبتدئين</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="lesson3" class="lesson">
+            <h2>🖨️ أمر print()</h2>
+            <div class="explanation">
+                <p>الأمر print() يستخدم لعرض النصوص والبيانات على الشاشة.</p>
+                <p>هذا أول أمر ستتعلمه في بايثون!</p>
+                <p>الصيغة: print("النص الذي تريد عرضه")</p>
+                <p>يمكنك استخدام print() لعرض:</p>
+                <ul>
+                    <li>النصوص</li>
+                    <li>الأرقام</li>
+                    <li>نتائج العمليات الحسابية</li>
+                    <li>قيم المتغيرات</li>
+                </ul>
+            </div>
+            <div class="example">
+                <h3>أمثلة متنوعة:</h3>
+                <p><strong>مثال 1:</strong> طباعة النصوص</p>
+                <div class="code-block">
+print("أهلاً وسهلاً")
+print("أنا أتعلم بايثون")
+print("بايثون لغة ممتعة!")
+                </div>
+                <p><strong>مثال 2:</strong> طباعة الأرقام</p>
+                <div class="code-block">
+print(42)
+print(3.14)
+print(-10)
+                </div>
+                <p><strong>مثال 3:</strong> طباعة مع رموز التعبير</p>
+                <div class="code-block">
+print("🐍 بايثون")
+print("🎉 مبروك!")
+print("💻 تعلم البرمجة")
+                </div>
+            </div>
+            <div class="exercise">
+                <h3>🎯 تمرين تفاعلي:</h3>
+                <p>اكتب أمر print() لعرض عبارة "أحب البرمجة"</p>
+                <input type="text" id="input3" placeholder="اكتب الأمر هنا..." class="answer-input">
+                <button onclick="checkAnswer('input3', 'feedback3')">تحقق من الإجابة</button>
+                <button onclick="showCorrectAnswer('input3', 'feedback3')">عرض الإجابة الصحيحة</button>
+                <div id="feedback3" class="feedback"></div>
+                <button onclick="toggleAnswer('answer3')">إظهار إجابة مقترحة</button>
+                <div id="answer3" class="answer hidden">
+                    <div class="code-block">print("أحب البرمجة")</div>
+                </div>
+            </div>
+        </div>
+
+        <div id="lesson4" class="lesson">
+            <h2>📦 المتغيرات</h2>
+            <div class="explanation">
+                <p>المتغيرات مثل الصناديق التي نخزن فيها المعلومات.</p>
+                <p>كل متغير له اسم وقيمة.</p>
+                <p>الصيغة: اسم_المتغير = القيمة</p>
+                <p>أنواع المتغيرات في بايثون:</p>
+                <ul>
+                    <li>النصوص (strings) - مثل: "أحمد"</li>
+                    <li>الأرقام (numbers) - مثل: 25</li>
+                    <li>الأرقام العشرية (float) - مثل: 3.14</li>
+                </ul>
+                <p>قواعد تسمية المتغيرات:</p>
+                <ul>
+                    <li>يمكن أن يحتوي على حروف وأرقام وشرطة سفلية</li>
+                    <li>لا يمكن أن يبدأ برقم</li>
+                    <li>لا يمكن استخدام الكلمات المحجوزة</li>
+                </ul>
+            </div>
+            <div class="example">
+                <h3>أمثلة متنوعة:</h3>
+                <p><strong>مثال 1:</strong> متغيرات نصية</p>
+                <div class="code-block">
+name = "أحمد"
+city = "الرياض"
+country = "المملكة العربية السعودية"
+                </div>
+                <p><strong>مثال 2:</strong> متغيرات رقمية</p>
+                <div class="code-block">
+age = 25
+height = 175
+weight = 70.5
+                </div>
+                <p><strong>مثال 3:</strong> استخدام المتغيرات</p>
+                <div class="code-block">
+first_name = "محمد"
+last_name = "العلي"
+full_name = first_name + " " + last_name
+age = 30
+
+print(full_name)
+print("العمر:", age)
+                </div>
+            </div>
+            <div class="exercise">
+                <h3>🎯 تمرين تفاعلي:</h3>
+                <p>أنشئ متغير باسم your_age وقيمته 20</p>
+                <input type="text" id="input4" placeholder="اكتب الكود هنا..." class="answer-input">
+                <button onclick="checkAnswer('input4', 'feedback4')">تحقق من الإجابة</button>
+                <button onclick="showCorrectAnswer('input4', 'feedback4')">عرض الإجابة الصحيحة</button>
+                <div id="feedback4" class="feedback"></div>
+                <button onclick="toggleAnswer('answer4')">إظهار إجابة مقترحة</button>
+                <div id="answer4" class="answer hidden">
+                    <div class="code-block">
+my_name = "اسمك"
+my_age = عمرك
+my_city = "مدينتك"
+
+print(my_name)
+print(my_age)
+print(my_city)
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="lesson5" class="lesson">
+            <h2>🎯 تمارين شاملة</h2>
+            <div class="explanation">
+                <p>حان وقت تطبيق ما تعلمته!</p>
+                <p>جرب حل هذه التمارين الشاملة:</p>
+                <p>هذه التمارين تجمع كل ما تعلمته: print() والمتغيرات</p>
+            </div>
+            <div class="exercise">
+                <h3>التمرين الأول:</h3>
+                <p>اكتب برنامجاً يرحب بال用户 ويسأله عن اسمه</p>
+                <input type="text" id="input5" placeholder="اكتب الكود هنا..." class="answer-input">
+                <button onclick="checkAnswer('input5', 'feedback5')">تحقق من الإجابة</button>
+                <button onclick="showCorrectAnswer('input5', 'feedback5')">عرض الإجابة الصحيحة</button>
+                <div id="feedback5" class="feedback"></div>
+                <button onclick="toggleAnswer('ex1')">إظهار الحل الكامل</button>
+                <div id="ex1" class="answer hidden">
+                    <div class="code-block">
+print("مرحباً بك في عالم بايثون!")
+print("ما هو اسمك؟")
+                    </div>
+                </div>
+            </div>
+            <div class="exercise">
+                <h3>التمرين الثاني:</h3>
+                <p>أنشئ متغيرات لعمرك والسنة الحالية واعرضهما</p>
+                <input type="text" id="input6" placeholder="اكتب الكود هنا..." class="answer-input">
+                <button onclick="checkAnswer('input6', 'feedback6')">تحقق من الإجابة</button>
+                <button onclick="showCorrectAnswer('input6', 'feedback6')">عرض الإجابة الصحيحة</button>
+                <div id="feedback6" class="feedback"></div>
+                <button onclick="toggleAnswer('ex2')">إظهار الحل الكامل</button>
+                <div id="ex2" class="answer hidden">
+                    <div class="code-block">
+my_age = 20
+current_year = 2024
+
+print("عمري هو:", my_age)
+print("السنة الحالية هي:", current_year)
+                    </div>
+                </div>
+            </div>
+            <div class="exercise">
+                <h3>التمرين الثالث:</h3>
+                <p>اكتب برنامجاً يعرض معلومات عنك (اسم، عمر، هواية)</p>
+                <input type="text" id="input7" placeholder="اكتب الكود هنا..." class="answer-input">
+                <button onclick="checkAnswer('input7', 'feedback7')">تحقق من الإجابة</button>
+                <button onclick="showCorrectAnswer('input7', 'feedback7')">عرض الإجابة الصحيحة</button>
+                <div id="feedback7" class="feedback"></div>
+                <button onclick="toggleAnswer('ex3')">إظهار الحل الكامل</button>
+                <div id="ex3" class="answer hidden">
+                    <div class="code-block">
+name = "أحمد"
+age = 25
+hobby = "القراءة"
+
+print("اسمي:", name)
+print("عمري:", age, "سنة")
+print("هوايتي المفضلة:", hobby)
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>🎉 مبروك! لقد بدأت رحلتك في عالم البرمجة</p>
+        <p>استمر في التعلم والممارسة 💪</p>
+        <p style="margin-top: 1rem; font-size: 0.9rem; opacity: 0.8;">Programmed by Eyad Mohamed</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
